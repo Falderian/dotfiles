@@ -35,7 +35,7 @@ offset_y = 0
 # ==============================================================================
 
 [layout]
-mode = "dwindle"
+mode = "master"
 gap = 5
 
 [layout.struts]

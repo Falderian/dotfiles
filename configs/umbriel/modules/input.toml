@@ -13,7 +13,7 @@ sensitivity = 0.0
 # Touchpad settings live in modules/laptop.toml (laptop-only).
 
 [input.focus]
-follows_mouse = true
+follows_mouse = 'sloppy'
 hover_raises = true
 
 [input.cursor]

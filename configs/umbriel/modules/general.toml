@@ -38,4 +38,3 @@ GTK_THEME_ICON = "Papirus"
 enabled = true
 delay_ms = 500
 action = "overview-open"
-

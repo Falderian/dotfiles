@@ -3,11 +3,12 @@
 # Defining this table replaces Umbriel's built-in bind set, so every binding
 # that should remain available is listed here.
 # ==============================================================================
-
 [keybinds]
-
 # --- Applications and session ------------------------------------------------
 "Mod+Return" = { action = "spawn foot", repeat = false }
+"Mod+B" = "spawn helium-browser"
+"Mod+E" = "spawn tuck"
+
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
@@ -17,17 +18,8 @@
 "Mod+Ctrl+Space" = { action = "window-toggle-floating", repeat = false }
 "Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
 
-# App launchers from the ML4W scripts.
-"Mod+E" = "spawn ~/.config/ml4w/settings/filemanager.sh"
-"Mod+B" = "spawn ~/.config/ml4w/settings/browser.sh"
-
 # --- Noctalia panels (replace the old rofi menus) ---------------------------
-# Mod+R  app launcher        (was rofi drun)
-# Mod+W  window switcher     (was rofi window)
-# Mod+N  notification center (was rofi + mako history)
-# Mod+M  session/power menu  (was rofi power menu)
-# Mod+V  clipboard history   (was rofi + cliphist)
-"Mod+R" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Alt+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "Mod+O" = { action = "spawn noctalia msg window-switcher", repeat = false }
 "Alt+Tab" = { action = "spawn noctalia msg window-switcher hold", repeat = false }
 "Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold reverse", repeat = false }
@@ -42,8 +34,14 @@
 "Mod+Down" = "window-focus-down"
 "Mod+H" = "window-focus-left"
 "Mod+L" = "window-focus-right"
-"Mod+K" = "window-focus-up"
-"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-or-workspace-up"
+"Mod+J" = "window-focus-or-workspace-down"
+
+# --- Scratchpad (implicit default pad) --------------------------------------
+"Mod+BackSpace" = { action = "scratchpad-toggle terminals", repeat = false }
+"Mod+Shift+BackSpace" = { action = "window-move-to-scratchpad terminals", repeat = false }
+"Mod+Ctrl+BackSpace" = { action = "window-restore-from-scratchpad terminals", repeat = false }
+"Mod+Alt+BackSpace" = { action = "scratchpad-focus-next terminals", repeat = false }
 
 # --- Resize (Hyprland used 20 px relative resizes) --------------------------
 "Mod+Shift+Left" = "window-modify-primary-extent -0.05"
@@ -52,7 +50,6 @@
 "Mod+Shift+Down" = "window-modify-secondary-extent 0.05"
 
 # --- Window state and layout -------------------------------------------------
-# Hyprland's Mod+P toggled pseudo-tiling, which Umbriel does not implement.
 # Pinning is the closest available window state.
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+Tab" = "workspace-next"
@@ -85,7 +82,7 @@
 
 "Mod+Shift+j" = { action = "workspace-next" }
 "Mod+Shift+k" = { action = "workspace-previous" }
- 
+
 # Hyprland: Super+mouse_down/up switched workspace e+1 / e-1.
 "Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 150 }
 "Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 150 }
@@ -117,3 +114,8 @@
 "Mod+Shift+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
 
 # Brightness keys are laptop-only; see modules/laptop.toml.
+
+
+[[scratchpad]]
+name = "terminals"
+layout.mode = "dwindle"
