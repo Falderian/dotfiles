@@ -1,0 +1,254 @@
+[audio]
+spectrum_frame_rate = 165
+
+[bar.default]
+background_opacity = 0.7799999825656414
+concave_edge_corners = false
+end = [ "media", "tray", "volume", "bluetooth", "keyboard_layout", "notes", "notifications" ]
+font_family = "Roboto"
+font_weight = 400
+margin_ends = 10
+padding = 10
+radius = 8
+shadow = false
+start = [ "launcher", "workspaces", "cpu", "sysmon", "temp", "network_rx", "ram" ]
+
+[bluetooth]
+connect_when_enabled = true
+connection_notifications = true
+
+[calendar]
+enabled = true
+refresh_minutes = 30
+
+    [calendar.account.azati]
+    color = "primary"
+    name = "work"
+    server_url = "https://calendar.google.com/calendar/ical/mikita.stasialovich%40azati.com/public/basic.ics"
+    type = "ics"
+
+    [calendar.account.personal_id]
+    type = "google"
+
+    [calendar.account.work]
+    type = "google"
+
+[[control_center.shortcuts]]
+type = "bluetooth"
+
+[[control_center.shortcuts]]
+type = "caffeine"
+
+[[control_center.shortcuts]]
+type = "notification"
+
+[[control_center.shortcuts]]
+type = "dark_mode"
+
+[[control_center.shortcuts]]
+type = "weather"
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+background_opacity = 0.669999985024333
+cross_axis_padding = 0
+enabled = true
+icon_shadow = true
+icon_size = 38
+main_axis_padding = 0
+radius = 4
+reserve_space = false
+show_dots = true
+smart_auto_hide = true
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 300.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 120.0
+
+[location]
+address = "Hrodna"
+
+[lockscreen]
+allow_empty_password = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@WL-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 472.0
+    cy = 840.0
+    output = "WL-1"
+    placement_height = 1022.0
+    placement_width = 943.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[nightlight]
+enabled = true
+temperature_day = 8000
+
+[osd]
+offset_y = 200
+position = "bottom_center"
+position_vertical = "bottom_center"
+
+[plugin_settings."noctalia/wallhaven"]
+download_dir = "/home/admin/Pictures"
+
+[plugins]
+enabled = [ "noctalia/notes" ]
+
+[shell]
+font_family = "Roboto"
+settings_show_advanced = false
+
+    [shell.launcher]
+    category_icons_only = true
+    layout = "simple"
+
+    [shell.panel]
+    session_placement = "floating"
+    session_position = "top_center"
+
+    [shell.screenshot]
+    confirm_region = true
+    region_modifier = "ctrl"
+
+    [shell.session]
+    grid_columns = 2
+
+    [shell.window_switcher]
+    style = "compact"
+
+[system.monitor]
+cpu_poll_seconds = 5
+disk_poll_seconds = 0
+memory_poll_seconds = 5
+network_poll_seconds = 5
+
+[theme]
+builtin = "Nord"
+community_palette = "Murata"
+mode = "dark"
+source = "community"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "qt", "umbriel" ]
+
+[wallpaper.default]
+path = "/home/admin/Pictures/deer.jpg"
+
+[wallpaper.last]
+path = "/home/admin/Pictures/deer.jpg"
+
+[wallpaper.monitors.DP-2]
+path = "/home/admin/Pictures/deer.jpg"
+
+[[wallpaper.favorite]]
+path = "/home/admin/Pictures/Gemini_Generated_Image_dk6mgsdk6mgsdk6m.jpg"
+
+[[wallpaper.favorite]]
+community_palette = "Murata"
+palette_source = "community"
+path = "/home/admin/Pictures/arch.jpeg"
+theme_mode = "light"
+
+[[wallpaper.favorite]]
+community_palette = "Murata"
+palette_source = "community"
+path = "/home/admin/Pictures/red-eyes.jpg"
+theme_mode = "dark"
+
+[widget.clipboard]
+enabled = false
+
+[widget.clock]
+format = "{:%H:%M  •  %d %b}"
+
+[widget.notes]
+type = "noctalia/notes:notes"
+
+[widget.sysmon]
+stat = "gpu_usage"
